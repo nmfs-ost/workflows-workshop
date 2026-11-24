@@ -528,7 +528,7 @@ your_table <- head(petrale) |>
   gt::gt()
 
 # Show your table
-your_table
+stockplotr::theme_table(your_table)
 ```
 ````
 
@@ -571,9 +571,6 @@ Put your alternative text in a chunk option called 'fig-alt' (example below).
 #| echo: false # show only the output, not the code
 #| fig-cap: This is your figure caption.
 #| fig-alt: This is your figure alternative text.
-
-# Import your data
-load(fs::path("petrale_conout.rda"))
 
 petrale2 <- out_new |>
                     dplyr::filter(module_name == "timeseries") |>
@@ -909,7 +906,7 @@ We are planning to expand the `convert_output()` function in {stockplotr} to be 
 - sdmTMB
 - AMAK
 
-However, there are many bespoke and additional models used by assessment scientists across the U.S. We want to include in the function. This will take a lot of resources, so we appreciate contributions to expand its functionality.
+However, there are many bespoke and additional models used by assessment scientists across the U.S. we want to include in the function. This will take a lot of resources, so we appreciate contributions to expand its functionality.
 
 For more information on planned developments and timeline, see:
 
