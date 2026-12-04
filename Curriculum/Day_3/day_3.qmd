@@ -396,6 +396,10 @@ rda$latex_table
 The `save_all_plots()` function allows you to automatically create and export all available figures and tables. 
 :::
 
+::: callout-tip
+The `gather_rda_text()` function allows you to view the captions and alt text for all available figures and tables. 
+:::
+
 ::: {.callout-note appearance="minimal"}
 Break for questions
 :::
