@@ -1865,8 +1865,28 @@ Tip
 <p>We are working on a pipeline that will allow for the direct transmittance of assessment and time series data from <code>asar</code> to SIS. Currently, there are two main components of this in-progress pipeline:</p>
 <ol type="1">
 <li><code>stockplotr::extract_sis_data()</code>: Semi-automates the extraction of key quantities from model results and time series data from exported figure/table <code>.rda</code> files [available now]</li>
-<li><code>asar::export_to_sis()</code>: Semi-automates the insertion of data into SIS-ready formats and exports it to SIS [in-progress]</li>
 </ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/sis-assessment-template.png" class="img-fluid figure-img" alt="A screenshot of the head of a data frame containing 5 columns: Variable, Explanation, Optional, Default, and Value. These columns contain assessment-related data, such as the model identifier, point of contact, and assessment type, that can be formatted and sent to SIS."></p>
+<figcaption>Snippet from the template containing assessment-related data (‘sis-assmt-template.csv’).</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/sis-ts-example.png" class="img-fluid figure-img" alt="A screenshot of the head of a data frame containing 6 columns: Year, Category, Primary, Description, Unit, and Value. These columns contain time series data associated with recruitment, index of abundance, total catch, and more, that can be formatted and sent to SIS."></p>
+<figcaption>Snippet from a partially-filled template containing time series data (‘sis-ts-template.csv’).</figcaption>
+</figure>
+</div>
+<ol start="2" type="1">
+<li><code>asar::export_to_sis()</code>: Semi-automates the insertion of data into SIS-ready formats and exports it to SIS [in-progress]. Currently sends json to a Google Drive folder while the API is being created. <em>Please email SIS administrator Jeff Vieser if you use this function while the API is being developed.</em></li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/sis-json-example.png" class="img-fluid figure-img" alt="A screenshot of the head of a json file containing nested data, the first level containing assessment-related data such as a model identifier, point of contact, and categorical descriptors of catch, abundance, and more. This json file can be sent to SIS using asar::export_to_sis()."></p>
+<figcaption>Snippet from a json file containing assessment and time series data that can be sent to SIS.</figcaption>
+</figure>
+</div>
 <p>For more information, check out the <a href="https://nmfs-ost.github.io/stockplotr/articles/extract-sis-data.html">“Automating data extraction for SIS” vignette</a>.</p>
 </section>
 </section>
